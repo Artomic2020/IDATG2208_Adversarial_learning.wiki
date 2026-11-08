@@ -3,7 +3,7 @@ Name Art Jorstad Olson
 Course IDATG2208 – Machine Learning11.08.2026
 Student no. 502559 
 Paper:
-Hou, Z., Gao, W., & Liu, X. (2026, April). Fine-Grained Iterative Adversarial Attacks with Limited Computation Budget. In International Conference on Learning Representations (Vol. 2026, pp. 75235-75250). 
+Hou, Z., Gao, W., & Liu, X. (2026, April). Fine-Grained Iterative Adversarial Attacks with Limited Computation Budget. In International Conference on Learning Representations (Vol. 2026, pp. 75235-75250). https://arxiv.org/pdf/2510.26981
 
 Book (Chapter 12)
 Géron, A. (2025). Hands-on machine learning with Scikit-Learn and PyTorch. O’Reilly Media. https://www.oreilly.com/library/view/-/9798341607972 
